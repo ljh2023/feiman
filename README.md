@@ -12,7 +12,17 @@
 
 ## 安装
 
-将 `SKILL.md` 放入 `~/.claude/skills/feiman/` 目录，重启 Claude Code 即可使用。
+把 `SKILL.md` 放进 agent 的 skills 目录，重启 agent 即可使用：
+
+```bash
+# 本仓库镜像的是这个目录
+mkdir -p ~/.agents/skills/feiman && cp SKILL.md ~/.agents/skills/feiman/
+
+# Claude Code
+mkdir -p ~/.claude/skills/feiman && cp SKILL.md ~/.claude/skills/feiman/
+```
+
+`SKILL.md` 是纯文本 + YAML frontmatter，任何支持 skills 的 agent 都能用，不只 Claude Code。
 
 ## 工作方式
 
